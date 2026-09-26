@@ -24,7 +24,7 @@
   },
   "sources": {
     "animepahe": {
-      "disabled": true,
+      "disabled": false,
       "message": "Disabled by admin"
     },
     "gojo": {
