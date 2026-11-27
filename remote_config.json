@@ -6,7 +6,7 @@
     "app": [
       {
         "id": 7,
-        "enabled": true,
+        "enabled": false,
         "title": "v2.1.6 IS HERE! BEEN A WHILE, HUH?",
         "message": "Hey everyone! It's been a little while since the last update, but we're back with v2.1.6!\n\nWhat's new?\n\n• Added default player preferences (Sub/Dub, Quality, Audio)\n  Set your preferences once and ShonenX will remember them. No more picking the same settings every episode.\n\n• Added subtitle padding\n  A little more breathing room for subtitles, so they don't sit right against the edge of your screen.\n\n• Fixed subtitle outline/stroke\n  Fixed subtitle outlines not rendering correctly, making them harder to read in brighter scenes.\n\nThat's it for this release! A few small but worthwhile improvements to make your watching experience better.\n\nThanks for being here and continuing to use ShonenX. More soon!",
         "type": "warning"
