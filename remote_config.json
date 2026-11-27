@@ -5,17 +5,17 @@
   "announcements": {
     "app": [
       {
-        "id": 6,
-        "enabled": false,
-        "title": "v2.0.6?? SO FAST!, GOATED RIGHT??",
-        "message": "What's new?\n\n• Added default player preferences (Sub/Dub, Quality, Audio)\n  Because selecting the same settings every episode builds character, but gets annoying after episode 847.\n\n• Added subtitle padding\n  For those who enjoy reading subtitles without them cuddling the edge of the screen.\n\n• Fixed subtitle outline/stroke\n  Subtitles should now be visible instead of playing hide-and-seek with bright scenes.\n\nIf something breaks, it's a bug.\nIf nothing breaks, I'm just as surprised as you are.",
+        "id": 7,
+        "enabled": true,
+        "title": "v2.1.6 IS HERE! BEEN A WHILE, HUH?",
+        "message": "Hey everyone! It's been a little while since the last update, but we're back with v2.1.6!\n\nWhat's new?\n\n• Added default player preferences (Sub/Dub, Quality, Audio)\n  Set your preferences once and ShonenX will remember them. No more picking the same settings every episode.\n\n• Added subtitle padding\n  A little more breathing room for subtitles, so they don't sit right against the edge of your screen.\n\n• Fixed subtitle outline/stroke\n  Fixed subtitle outlines not rendering correctly, making them harder to read in brighter scenes.\n\nThat's it for this release! A few small but worthwhile improvements to make your watching experience better.\n\nThanks for being here and continuing to use ShonenX. More soon!",
         "type": "warning"
       }
     ],
     "website": [
       {
         "id": 1,
-        "enabled": true,
+        "enabled": false,
         "title": "ShonenX RE is OUT!",
         "message": "There maybe bugs in the RE, but overall you can use the app watch shit normally or read manga, Manga feature is very new so deal with bugs for now.",
         "type": "warning"
