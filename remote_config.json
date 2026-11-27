@@ -5,8 +5,8 @@
   "announcements": {
     "app": [
       {
-        "id": 7,
-        "enabled": false,
+        "id": 8,
+        "enabled": true,
         "title": "v2.1.6 IS OUT! QUICK FAVOUR?",
         "message": "ShonenX v2.1.6 is finally here!\n\nOne tiny favour: if you enjoy ShonenX, please consider starring the GitHub repo! We accidentally lost all our stars due to a repository visibility mishap, so we're rebuilding from zero. 😭\n\nAlready starred? You can ignore this, and thank you for the support!",
         "type": "warning"
